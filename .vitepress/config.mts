@@ -73,6 +73,7 @@ export default defineConfig({
           { text: '环境配置', link: '/dev/environment' },
           { text: '项目结构', link: '/dev/structure' },
           { text: '插件 API', link: '/dev/plugin_api' },
+          { text: '插件开发指南', link: '/dev/plugin_dev' },
           { text: '贡献指南', link: '/CONTRIBUTING' },
         ],
       },

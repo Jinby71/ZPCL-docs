@@ -9,7 +9,7 @@ ZPCL Launcher 是 Zalith Launcher 2 的修改版，按 GNU GPLv3 分发。本版
 | 项目 | 内容 |
 | --- | --- |
 | 本版本名称 | ZPCL Launcher（短名 ZPCL） |
-| 本版本版本号 | 1.5.7（versionCode 200110） |
+| 本版本版本号 | 1.5.8（versionCode 200111） |
 | 上游源码基线 | Zalith Launcher 2 2.8.1（2026-11 合并，此前是 2.6.1） |
 | 上游版权 | Copyright (C) 2025–2026 MovTery and contributors |
 

@@ -36,6 +36,7 @@ ZPCL Launcher 的中文文档站，基于 [VitePress](https://vitepress.dev) 构
 | 环境配置 | `dev/environment.md` | JDK、Android SDK、NDK 的安装与构建、签名、发布流程 |
 | 项目结构 | `dev/structure.md` | 顶层目录、界面层与业务层、不可修改的标识 |
 | 插件 API | `dev/plugin_api.md` | 开放接口、清单与页面、积木与动作、数据通道 |
+| 插件开发指南 | `dev/plugin_dev.md` | 环境要求、工程骨架、四类模板、打包与调试、发布自查 |
 | 贡献指南 | `CONTRIBUTING.md` | 环境准备、写作规范、提交与 PR 流程 |
 | 贡献者名单 | `contributor.md` | 代码与文档贡献者头像（运行时取自 GitHub 接口）、参与方式 |
 | 隐私政策 | `privacy.md` | 本地存储、联网传输、权限、日志、保存与删除 |
@@ -75,7 +76,8 @@ ZPCL-docs/
 ├── dev/
 │   ├── environment.md               # 环境配置
 │   ├── structure.md                 # 项目结构
-│   └── plugin_api.md                # 插件 API
+│   ├── plugin_api.md                # 插件 API
+│   └── plugin_dev.md                # 插件开发指南
 ├── _ref/                            # 参照仓库克隆，不参与构建与提交
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
