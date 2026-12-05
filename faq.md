@@ -1,6 +1,6 @@
 # 常见问题
 
-本页问题整理自官方 README、NOTICE 与 1.5.6 发布说明。启动器本身的问题请提交至[官方 Issues](https://github.com/zuanxu53-hub/ZPCL-Launcher/issues)，本站不处理启动器的缺陷反馈。
+本页问题整理自官方 README、NOTICE 与 1.5.7 发布说明。启动器本身的问题请提交至[官方 Issues](https://github.com/zuanxu53-hub/ZPCL-Launcher/issues)，本站不处理启动器的缺陷反馈。
 
 ## 设备与安装
 
@@ -65,6 +65,14 @@
 这些模组要求桌面 OpenGL 3.3+。启动器会进行自动兼容，但设备 GPU 与渲染器能力决定上限。
 
 请在实例的「版本设置」中更换渲染器后重试。仍无法运行则说明设备性能不足，需改用更轻量的方案。
+
+### 如何导入渲染器或 Vulkan 驱动？
+
+1.5.7 起支持。渲染器下拉与驱动下拉均含「从文件导入」项，原生「视频设置」页的渲染器卡片与驱动卡片亦设导入按钮。
+
+渲染器可导入 `.so` 文件、包含 `.so` 的 `.zip` 压缩包或整个目录。Vulkan 驱动需为 AdrenoTools 格式的驱动包，即 `meta.json` 与 `libvulkan_freedreno.so` 同处一个目录或压缩包。导入后立即出现在列表中，无需重启。
+
+内置 Turnip 无法识别的 GPU（例如 Adreno 710）可导入自备驱动后选用。
 
 ## 下载与资源
 
