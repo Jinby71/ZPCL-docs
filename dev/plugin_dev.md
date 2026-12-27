@@ -205,7 +205,7 @@ class PluginProvider : ContentProvider() {
 
 ### 不使用 APK 的情形
 
-开发线自 1.5.7 起可在启动器中直接导入文件（正式线至 1.5.9 尚未并入）：
+开发线自 1.5.7 起可在启动器中直接导入文件（正式版至 2.0 未包含）：
 
 - 渲染器：`.so` 文件、包含 `.so` 的 zip 压缩包或目录，落盘至 `files/local_renderers/`
 - 驱动：AdrenoTools ZIP，含 `meta.json` 与 `libvulkan_freedreno.so`，落盘至 `files/vulkan_drivers/`，启动器自动补入 `liblinkerhook.so`
@@ -276,6 +276,7 @@ adb shell content call --uri content://com.example.myplugin.pclplugin --method s
 | 1.5.7 | 开发线可从文件导入渲染器与驱动，与插件协议无关 |
 | 1.5.8 | 修复 1.5.7 的首次启动闪退；正式线重新构建，取消导入入口 |
 | 1.5.9 | 修复 Minecraft 26.4 着色器管线崩溃等运行问题，插件协议不变 |
+| 2.0 | 修复 Minecraft 26.3 竖屏问题，新增迁移到 ZPCL NEXT 的入口；插件协议不变，为最后一个版本 |
 
 旧版启动器遇到未知 `type` 时整块跳过。新积木不会导致异常，仅在旧版本上不显示。
 

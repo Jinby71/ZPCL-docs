@@ -2,7 +2,9 @@
 
 ZPCL Launcher 是 Android 平台上的 Minecraft Java 版启动器。启动核心来自 [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2) 与 [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)，界面按 [PCL2](https://github.com/Meloong-Git/PCL) 的分栏结构实现，使用 Jetpack Compose 编写。
 
-当前版本为 1.5.9（versionCode `200112`），上游基线是 Zalith Launcher 2 2.8.1。本版本属非官方修改版，与上游官方无隶属关系。
+当前版本为 2.0（versionCode `200115`），上游基线是 Zalith Launcher 2 2.8.1。本版本属非官方修改版，与上游官方无隶属关系。
+
+2.0 是 ZPCL Launcher 的最后一个版本，此后不再发布更新。项目后续由 [ZPCL NEXT](https://github.com/zuanxu53-hub/ZPCL-NEXT) 承接，目前尚未推出。迁移方法见[常见问题](/faq)的「如何迁移到 ZPCL NEXT」。
 
 本页内容整理自官方仓库的 README、NOTICE、插件指南与[官网](https://zpcl.fun)。安装包、源码与问题反馈均以官方仓库为准。
 
